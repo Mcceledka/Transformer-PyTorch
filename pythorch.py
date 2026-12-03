@@ -17,7 +17,7 @@ for word in words:
     ids.append(vocab[word])
 
 # Создание Embedding'a (превращаем ID токенов в векторы смысла)
-embedding = nn.Embedding(num_embeddings=3, embedding_dim=4)
+embedding = nn.Embedding(num_embeddings=len(ids), embedding_dim=4)
 token_ids = torch.tensor(ids)
 vectors = embedding(token_ids)
 
