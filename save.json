@@ -1,0 +1,192 @@
+[
+    {
+        "name": "Гильберт",
+        "level": 45,
+        "health": 90
+    },
+    {
+        "name": "Фрирен",
+        "level": 35,
+        "health": 40
+    },
+    {
+        "name": "Ложная слеза",
+        "level": 40,
+        "health": 65
+    },
+    {
+        "name": "Химмель",
+        "level": 50,
+        "health": 85
+    },
+    {
+        "name": "Хайтер",
+        "level": 42,
+        "health": 60
+    },
+    {
+        "name": "Айзен",
+        "level": 48,
+        "health": 95
+    },
+    {
+        "name": "Штарк",
+        "level": 38,
+        "health": 80
+    },
+    {
+        "name": "Ферн",
+        "level": 36,
+        "health": 45
+    },
+    {
+        "name": "Аура",
+        "level": 55,
+        "health": 70
+    },
+    {
+        "name": "Махат",
+        "level": 60,
+        "health": 100
+    },
+    {
+        "name": "Тор",
+        "level": 58,
+        "health": 95
+    },
+    {
+        "name": "Локи",
+        "level": 40,
+        "health": 55
+    },
+    {
+        "name": "Один",
+        "level": 60,
+        "health": 80
+    },
+    {
+        "name": "Фрейя",
+        "level": 45,
+        "health": 65
+    },
+    {
+        "name": "Бальдр",
+        "level": 47,
+        "health": 75
+    },
+    {
+        "name": "Тюр",
+        "level": 44,
+        "health": 85
+    },
+    {
+        "name": "Хель",
+        "level": 50,
+        "health": 60
+    },
+    {
+        "name": "Фенрир",
+        "level": 52,
+        "health": 90
+    },
+    {
+        "name": "Ёрмунганд",
+        "level": 59,
+        "health": 99
+    },
+    {
+        "name": "Сурт",
+        "level": 57,
+        "health": 98
+    },
+    {
+        "name": "Зевс",
+        "level": 60,
+        "health": 95
+    },
+    {
+        "name": "Арес",
+        "level": 50,
+        "health": 88
+    },
+    {
+        "name": "Афина",
+        "level": 48,
+        "health": 70
+    },
+    {
+        "name": "Гефест",
+        "level": 43,
+        "health": 80
+    },
+    {
+        "name": "Гермес",
+        "level": 40,
+        "health": 50
+    },
+    {
+        "name": "Посейдон",
+        "level": 55,
+        "health": 85
+    },
+    {
+        "name": "Аид",
+        "level": 58,
+        "health": 92
+    },
+    {
+        "name": "Персефона",
+        "level": 42,
+        "health": 60
+    },
+    {
+        "name": "Артемида",
+        "level": 46,
+        "health": 65
+    },
+    {
+        "name": "Аполлон",
+        "level": 47,
+        "health": 75
+    },
+    {
+        "name": "Геракл",
+        "level": 51,
+        "health": 100
+    },
+    {
+        "name": "Ахиллес",
+        "level": 49,
+        "health": 85
+    },
+    {
+        "name": "Персей",
+        "level": 45,
+        "health": 78
+    },
+    {
+        "name": "Медуза",
+        "level": 39,
+        "health": 55
+    },
+    {
+        "name": "Минотавр",
+        "level": 41,
+        "health": 82
+    },
+    {
+        "name": "Цербер",
+        "level": 44,
+        "health": 90
+    },
+    {
+        "name": "Харон",
+        "level": 37,
+        "health": 50
+    },
+    {
+        "name": "Танатос",
+        "level": 54,
+        "health": 87
+    }
+]
