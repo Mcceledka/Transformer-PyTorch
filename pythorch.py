@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 
 # Разбивка текста на отдельные слова
-text = "Я люблю играть"
+text = "Я люблю играть очень сильно"
 words = text.split()
 start_index = 0
 vocab = {}
