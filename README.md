@@ -18,7 +18,7 @@
 ## 🚀 Как запустить
 1. Клонируйте репозиторий: `git clone https://github.com/Mcceledka/Transformer-PyTorch.git`
 2. Установите зависимости: `pip install -r requirements.txt`
-3. Запустите скрипт: `python main.py`
+3. Запустите скрипт: `python pythorch.py`
 
 ## 🎯 Планы по развитию
 - Добавить слой Feed-Forward Network.
