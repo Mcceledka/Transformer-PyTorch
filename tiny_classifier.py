@@ -46,7 +46,7 @@ Y_train = torch.tensor([[1.0], [0.0], [1.0], [0.0]]) # Правильные от
 loss_fn = nn.BCEWithLogitsLoss()
 optimiser = torch.optim.Adam(model.parameters(), lr=0.01)
 
-for epoch in range(5000): # 100 раз проходим по данным (100 эпох)
+for epoch in range(100): # 100 раз проходим по данным (100 эпох)
     optimiser.zero_grad() # Обязательно очищаем старые градиенты, если бы мы не очищали то можно сравнить с тем как писать на доске, с которой не стерли прошлые записи (градиенты накапливаются)
     prediction = model(X_train) # Прямой проход (проще говоря сеть делает предсказание)
     loss = loss_fn(prediction, Y_train) # считаем ошибку (потери)
